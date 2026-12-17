@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo ikan lele (placeholder vektor sederhana) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00796B" android:pathData="M0,0h108v108h-108z" />
+    <!-- badan -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M18,54 C30,38 56,36 72,48 L90,36 L90,72 L72,60 C56,72 30,70 18,54 Z" />
+    <!-- mata -->
+    <path android:fillColor="#00796B"
+        android:pathData="M30,50 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <!-- sungut -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:fillColor="#00000000"
+        android:pathData="M18,54 L8,46 M18,54 L8,62" />
+</vector>

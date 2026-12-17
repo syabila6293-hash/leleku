@@ -1,0 +1,4 @@
+# Opsional: isi hanya jika fitur AI chat digunakan.
+# Jangan unggah local.properties asli ke Git atau membagikan API key.
+AI_API_KEY=
+AI_BASE_URL=https://api.anthropic.com/v1/messages

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Leleku</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_kolam">Kolam</string>
+    <string name="nav_fcr">FCR</string>
+    <string name="nav_laporan">Laporan</string>
+    <string name="nav_profil">Profil</string>
+</resources>

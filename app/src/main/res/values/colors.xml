@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1769C2</color>
+    <color name="primary_dark">#123A70</color>
+    <color name="primary_container">#DCEBFA</color>
+    <color name="accent">#F28C28</color>
+    <color name="background">#F4F8FE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#172B4D</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="blue_soft">#EAF3FF</color>
+    <color name="orange_soft">#FFF1E3</color>
+    <color name="fcr_sangat_baik">#2E7D32</color>
+    <color name="fcr_baik">#7CB342</color>
+    <color name="fcr_cukup">#F9A825</color>
+    <color name="fcr_kurang">#EF6C00</color>
+    <color name="fcr_buruk">#C62828</color>
+    <color name="fcr_netral">#9E9E9E</color>
+    <color name="reminder_warn_bg">#FFF3CD</color>
+    <color name="reminder_warn_text">#7A5200</color>
+</resources>

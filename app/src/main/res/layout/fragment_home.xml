@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <!-- Ucapan selamat datang -->
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="12dp" app:cardCornerRadius="14dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:gravity="center_vertical" android:orientation="horizontal">
+                        <TextView android:id="@+id/tvSalam" android:layout_width="0dp"
+                            android:layout_height="wrap_content" android:layout_weight="1"
+                            android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:background="@drawable/bg_badge" android:paddingStart="10dp" android:paddingEnd="10dp"
+                            android:paddingTop="3dp" android:paddingBottom="3dp" android:text="Online"
+                            android:textColor="@color/primary" android:textSize="11sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ringkasan budidaya kamu" android:textColor="@color/text_secondary"
+                        android:textSize="12sp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Jumlah kolam aktif" android:textColor="@color/text_secondary" />
+                <TextView android:id="@+id/tvSumKolam" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                    android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Total bibit" android:textColor="@color/text_secondary" />
+                <TextView android:id="@+id/tvSumBibit" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                    android:textStyle="bold" />
+            </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        <!-- Kartu statistik (di bawah Selamat datang) -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:background="@drawable/bg_panel_hijau" android:orientation="horizontal" android:padding="12dp">
+        <com.google.android.material.card.MaterialCardView android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginEnd="5dp" android:layout_marginStart="0dp"
+            app:cardCornerRadius="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Kolam Aktif" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tvStatKolam" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0" android:textColor="@color/primary"
+                    android:textSize="26sp" android:textStyle="bold" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginEnd="0dp" android:layout_marginStart="5dp"
+            app:cardCornerRadius="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Total Bibit" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tvStatBibit" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0" android:textColor="@color/primary"
+                    android:textSize="26sp" android:textStyle="bold" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="20dp" android:layout_marginBottom="8dp"
+                android:text="Daftar Kolam Aktif" android:textColor="@color/text_primary"
+                android:textSize="16sp" android:textStyle="bold" />
+
+            <TextView android:id="@+id/tvKosong" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Belum ada kolam. Tambahkan di menu Kolam."
+                android:textColor="@color/text_secondary" />
+
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvKolam"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+
+            <!-- AI Konsultasi -->
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                app:cardBackgroundColor="@color/primary_container" app:cardCornerRadius="14dp"
+                app:cardElevation="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🤖  AI Konsultasi Budidaya" android:textColor="@color/primary_dark"
+                        android:textSize="16sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Butuh bantuan merawat lele? Konsultasikan masalah kolam, pakan, dan kualitas air."
+                        android:textColor="@color/text_primary" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnKonsultasi"
+                        android:layout_width="match_parent" android:layout_height="52dp"
+                        android:layout_marginTop="12dp" android:text="Mulai Konsultasi  →" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
